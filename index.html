@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crepesi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="login-gate-overlay" id="login-gate">
+      <div class="login-gate-card" style="text-align: center">
+        <div class="crepe-animation-container">
+          <div class="cooking-pan"></div>
+          <div class="flipping-crepe"></div>
+        </div>
+
+        <div class="login-brand" style="margin-bottom: 0">
+          <h2>Crepesi</span></h2>
+          <p
+            style="
+              color: var(--accent-gold);
+              font-weight: 600;
+              letter-spacing: 1px;
+              margin-top: 10px;
+            "
+          >
+            <i
+              class="fa-solid fa-circle-notch fa-spin"
+              style="margin-right: 6px"
+            ></i>
+            Loading Storefront...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="app-content-blur-wrapper" class="app-locked-state">
+      <header class="main-navbar">
+        <div class="nav-container">
+          <a href="#home" class="nav-brand">Crepesi</a>
+
+          <nav class="nav-links-desktop">
+            <a href="#home" class="nav-anchor active">Home</a>
+            <a href="#menu" class="nav-anchor">Menu</a>
+            <a href="#about" class="nav-anchor">About Us</a>
+            <a href="#contact" class="nav-anchor">Contact</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button
+              class="cart-trigger-btn"
+              id="open-cart-btn"
+              aria-label="Open Basket Layout"
+            >
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-counter-badge" id="global-cart-counter">0</span>
+            </button>
+            <button
+              class="mobile-hamburger-btn"
+              id="mobile-menu-toggle"
+              aria-label="Toggle Navigation Stack"
+            >
+              <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="mobile-drawer-overlay" id="mobile-drawer">
+        <div class="drawer-container">
+          <div class="drawer-header">
+            <h2>Navigation</h2>
+            <button class="close-drawer-btn" id="close-drawer-btn">
+              &times;
+            </button>
+          </div>
+          <nav class="drawer-nav-links">
+            <a href="#home" class="drawer-anchor">Home</a>
+            <a href="#menu" class="drawer-anchor">Menu</a>
+            <a href="#about" class="drawer-anchor">About Us</a>
+            <a href="#contact" class="drawer-anchor">Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <main>
+        <section id="home" class="hero-section-view">
+          <div class="hero-content-wrapper">
+            <span class="hero-tagline">Artisan & Always Fresh</span>
+            <h1 class="hero-title">
+              Warm, Golden Crepes Crafted to Perfection.
+            </h1>
+            <p class="hero-paragraph">
+              Indulge in our exquisite selection of Parisian-style sweet
+              confections and savory buckwheat masterpieces cooked live on
+              classical flat-top griddles.
+            </p>
+            <div class="hero-button-row">
+              <a href="#menu" class="btn btn-primary">Explore Live Menu</a>
+              <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+          </div>
+          <div class="hero-image-showcase">
+            <img
+              src="https://images.unsplash.com/photo-1519676867240-f03562e64548?w=800&auto=format&fit=crop&q=80"
+              alt="Signature Strawberry Nutella Crepe Display"
+              class="hero-main-img"
+            />
+            <div class="floating-stat-badge">
+              <i class="fa-solid fa-star"></i>
+              <span><strong>4.9</strong> Rated Studio Gastronomy</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="menu" class="menu-section-view">
+          <div class="section-center-headline">
+            <span class="sub-headline">Our Signature Selection</span>
+            <h2>Browse the Creperie Menu</h2>
+            <p>
+              Filter through our handcrafted delicacies sourced from premium
+              ingredients.
+            </p>
+
+            <div class="category-tabs-row">
+              <button class="tab-btn active" data-filter="all">
+                All Varieties
+              </button>
+              <button class="tab-btn" data-filter="sweet">
+                Sweet Confections
+              </button>
+              <button class="tab-btn" data-filter="savory">
+                Savory Masterpieces
+              </button>
+            </div>
+          </div>
+
+          <div class="menu-products-grid" id="menu-grid-target"></div>
+        </section>
+
+        <section id="about" class="about-section-view">
+          <div class="about-grid-layout">
+            <div class="about-image-stack">
+              <img
+                src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=800&auto=format&fit=crop&q=80"
+                alt="Chef Preparing Thin French Crepe Base Layer"
+                class="about-primary-img"
+              />
+            </div>
+            <div class="about-text-content">
+              <span class="sub-headline">The Artisan Craft</span>
+              <h2>Pouring Love into Every Single Thin Layer</h2>
+              <p>
+                Founded on authentic traditional recipes straight from the heart
+                of Brittany, Crepe House elevates the classic French street-food
+                staple into a fine dining artistic experience.
+              </p>
+              <p>
+                We source imported mill flours, authentic Belgian chocolate
+                varieties, and farm-fresh local organic produce daily to ensure
+                crisp edges, fluffy centers, and pristine flavor distributions.
+              </p>
+              <div class="about-perks-row">
+                <div class="perk-card">
+                  <i class="fa-solid fa-wheat-awn"></i>
+                  <span>Organic Flours</span>
+                </div>
+                <div class="perk-card">
+                  <i class="fa-solid fa-stroopwafel"></i>
+                  <span>Freshly Griddled</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-section-view">
+          <div class="contact-grid-layout">
+            <div class="contact-info-card">
+              <span class="sub-headline">Find Us Anytime</span>
+              <h2>Let's Get in Touch</h2>
+              <p>
+                Have catering requirements, large workspace orders, or custom
+                event processing queries?
+              </p>
+
+              <div class="info-details-stack">
+                <div class="info-row">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>742 Gourmet Boulevard, Culinary District</span>
+                </div>
+                <div class="info-row">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>+961 71 351-596</span>
+                </div>
+                <div class="info-row">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>crepsi@gmail.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-card">
+              <form id="general-contact-form" class="native-ui-form">
+                <div class="form-group-row">
+                  <div class="form-control-unit">
+                    <label>Name</label
+                    ><input type="text" placeholder="John Doe" required />
+                  </div>
+                  <div class="form-control-unit">
+                    <label>Email Address</label
+                    ><input
+                      type="email"
+                      placeholder="john@example.com"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="form-control-unit">
+                  <label>Your Message Context</label
+                  ><textarea
+                    rows="4"
+                    placeholder="How can our culinary team assist you?"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  Send Message Profile
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="cart-sidebar-drawer-overlay" id="cart-sidebar-drawer">
+        <div class="cart-drawer-panel">
+          <div class="cart-drawer-header">
+            <h3>Your Order Basket</h3>
+            <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+          </div>
+
+          <div class="cart-items-scroller" id="cart-items-target"></div>
+
+          <div class="cart-drawer-footer-metrics">
+            <div class="metric-line">
+              <span>Subtotal Value</span
+              ><strong id="cart-subtotal-display">$0.00</strong>
+            </div>
+            <p class="disclaimer-text">
+              Delivery optimization variables applied inside final system step.
+            </p>
+            <button
+              class="btn btn-primary w-100"
+              id="trigger-checkout-step-btn"
+            >
+              Proceed to System Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-modal-overlay" id="checkout-modal-layer">
+        <div class="checkout-modal-container">
+          <div class="checkout-header">
+            <h2>Secure Order Clearance Counter</h2>
+            <button class="close-checkout-btn" id="close-checkout-btn">
+              &times;
+            </button>
+          </div>
+
+          <div class="checkout-split-layout">
+            <form id="order-clearance-form" class="checkout-data-form">
+              <h3>Delivery Details</h3>
+              <div class="form-control-unit">
+                <label>Customer Name *</label
+                ><input
+                  type="text"
+                  id="chk-name"
+                  required
+                  placeholder="Jane Doe"
+                />
+              </div>
+              <div class="form-control-unit">
+                <label>Contact Telephone *</label
+                ><input
+                  type="tel"
+                  id="chk-phone"
+                  required
+                  placeholder="+961 71351596
+                />
+              </div>
+              <div class="form-control-unit">
+                <label>Destination Dropoff Address *</label
+                ><input
+                  type="text"
+                  id="chk-address"
+                  required
+                  placeholder="Apartment / Street / ZIP Code"
+                />
+              </div>
+              <button
+                type="submit"
+                class="btn btn-primary w-100"
+                style="margin-top: 15px"
+              >
+                Finalize & Submit Order Data
+              </button>
+            </form>
+
+            <div class="checkout-receipt-summary-panel">
+              <h3>Order Summary Execution</h3>
+              <div
+                class="summary-receipt-items-list"
+                id="checkout-summary-list-target"
+              ></div>
+              <div class="summary-final-total-line">
+                <span>Grand Total Amount Due:</span>
+                <strong id="checkout-grand-total-display">$0.00</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="success-alert-modal-overlay" id="success-alert-layer">
+        <div class="success-card-panel">
+          <div class="success-icon-animation-circle">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h2>Order Placed Successfully!</h2>
+          <p>
+            Your artisan crepes have entered our hot-plate production queues.
+            Our culinary delivery courier will arrive shortly.
+          </p>
+          <div class="invoice-summary-box" id="success-invoice-box"></div>
+          <button class="btn btn-primary" id="success-close-dismiss-btn">
+            Return to Digital Counter
+          </button>
+        </div>
+      </div>
+
+      <footer class="app-footer">
+        <div class="footer-grid-layout">
+          <div class="footer-brand-column">
+            <h3>Crepe<span>House</span></h3>
+            <p>
+              Bringing authentic premium Parisian culinary arts straight to your
+              doorstep.
+            </p>
+            <div class="footer-socials-row">
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="TikTok"
+                ><i class="fa-brands fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-links-column">
+            <h4>Sitemap Links</h4>
+            <a href="#home">Home Base</a>
+            <a href="#menu">Artisan Catalog</a>
+            <a href="#about">Our Backstory</a>
+            <a href="#contact">Contact Support</a>
+          </div>
+          <div class="footer-links-column">
+            <h4>Operation Matrix</h4>
+            <p>Mon - Fri: 8:00 AM - 10:00 PM</p>
+            <p>Sat - Sun: 9:00 AM - 11:00 PM</p>
+            <p
+              style="
+                color: var(--accent-gold);
+                font-weight: 600;
+                margin-top: 8px;
+              "
+            >
+              <i class="fa-solid fa-truck"></i> Live Fast Delivery Active
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom-copyright-bar">
+          <p>
+            &copy; 2026 Crepe House Gastronomy. All rights reserved globally.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
